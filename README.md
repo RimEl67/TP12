@@ -1,7 +1,5 @@
 # TP 12 – Service SOAP avec Apache CXF (JAX-WS, JAXB, WSDL, WS-Security)
 # Par: Rim EL ABBASSI
-## Cours
-**Architecture Microservices : Conception, Déploiement et Orchestration**
 
 ---
 
@@ -58,7 +56,6 @@ Le flux pédagogique est le suivant :
 ---
 <img width="1286" height="556" alt="image" src="https://github.com/user-attachments/assets/bf98df95-8f67-4d50-970d-eb438bf3c66f" />
 <img width="1200" height="607" alt="image" src="https://github.com/user-attachments/assets/a52a53fc-12da-4a87-a70a-a98d98ff5db6" />
-<img width="1190" height="610" alt="image" src="https://github.com/user-attachments/assets/ad05ee0a-3bb6-4ab7-b770-498168164842" />
 <img width="1275" height="624" alt="image" src="https://github.com/user-attachments/assets/730eaa38-d666-45f8-aad8-8c119246819b" />
 <img width="1058" height="529" alt="image" src="https://github.com/user-attachments/assets/6717d91a-9e0d-4076-9d95-867dd894979a" />
 <img width="1294" height="607" alt="image" src="https://github.com/user-attachments/assets/a3c01799-3d6c-4c1f-9b6f-0ada0b036242" />
